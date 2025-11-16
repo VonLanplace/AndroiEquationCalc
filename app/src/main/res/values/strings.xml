@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Eq2Grau2</string>
+    <string name="label" translatable="false">ax²+bx+c=0</string>
+    <string name="Axx" translatable="false">a</string>
+    <string name="Bx" translatable="false">b</string>
+    <string name="c" translatable="false">c</string>
+    <string name="result" translatable="false">=</string>
+    <string name="x1_x2" translatable="false">X\' ; X\"</string>
+    <string name="rootless">x = !R</string>
+    <string name="fill_axx">!ax²</string>
+    <string name="fill_bx">!bx</string>
+    <string name="fill_c">!c</string>
+    <string name="space_empty">null var</string>
+    <string name="no_root">x !e R</string>
+    <string name="x1" translatable="false">x\'=</string>
+    <string name="x2" translatable="false">x\"=</string>
+    <string name="xr" translatable="false">x=</string>
+    <string name="notxx">"!x*x</string>
+</resources>

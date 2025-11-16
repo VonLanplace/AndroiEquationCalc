@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Eq2Grau2</string>
+    <string name="rootless">x ∉ ℝ</string>
+    <string name="fill_axx">Insert a value for a!</string>
+    <string name="fill_bx">Insert a value for b!</string>
+    <string name="fill_c">Insert a value for c!</string>
+    <string name="space_empty">Value not inserted.</string>
+    <string name="no_root">x ∉ ℝ</string>
+    <string name="notxx">It is not a 2° degree equation.</string>
+</resources>
